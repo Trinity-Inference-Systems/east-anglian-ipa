@@ -1,0 +1,38 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Trinity Inference Systems and east-anglian-ipa contributors
+
+The curated linguistic tables (`data/tables/*.tsv`), hand-verified benchmark
+pronunciations (`data/gold/*.tsv`), phonological documentation
+(`docs/PHONOLOGY.md`), and compiled Traditional East Anglian IPA lexicons
+produced by this project are licensed under the Creative Commons Attribution
+4.0 International License (CC BY 4.0).
+
+Attribution note: this dataset encodes descriptive dialectology published by
+Peter Trudgill (1974, 2004, 2021), Robert Forby (1830), A. J. Ellis (1889),
+and the Survey of English Dialects (Vol. 3), and builds on open reference
+pronunciation lexicons (Britfone, ipa-dict, and CMUdict; see
+`THIRD_PARTY_NOTICES.md`). Please credit both this repository and the
+underlying dialectology scholarship when citing or redistributing derived
+lexicons.
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt: remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made. You may do so in any reasonable manner,
+  but not in any way that suggests the licensor endorses you or your use.
+- No additional restrictions: You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code (`src/`, `scripts/`, `tests/`) is licensed separately under the
+MIT License (`LICENSE`). Upstream seed lexicon licenses are documented in
+`THIRD_PARTY_NOTICES.md`.

@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "name": "britfone",
+      "file": "britfone.main.3.0.1.csv",
+      "url": "https://raw.githubusercontent.com/JoseLlarena/Britfone/master/britfone.main.3.0.1.csv",
+      "license": "MIT",
+      "sha256": "59f197e98520856d1cc88e380beb54e4314d8712efc4d588b6778819c502d920",
+      "lines": 16204,
+      "role": "Primary British English (RP/SSBE) IPA source (space-separated, preserves CURE ʊə)"
+    },
+    {
+      "name": "ipa_dict_en_uk",
+      "file": "ipa_dict_en_UK.txt",
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_UK.txt",
+      "license": "MIT",
+      "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "lines": 65119,
+      "role": "Broad coverage British English (en_UK) IPA fallback source"
+    },
+    {
+      "name": "cmudict",
+      "file": "cmudict.dict",
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+      "license": "BSD-2-Clause",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "lines": 135166,
+      "role": "Rhotic North American ARPABET structural cross-check (underlying /r/, TRAP/BATH, LOT/CLOTH, CURE)"
+    }
+  ]
+}

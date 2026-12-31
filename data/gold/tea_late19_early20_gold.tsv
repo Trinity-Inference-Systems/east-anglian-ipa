@@ -1,0 +1,112 @@
+word	ea_ir	expected_primary	expected_variants	feature_tags	citation	notes
+made	M FACE_I D	meːd		face_split,face_i	Trudgill 2004, 2021	ME /aː/ monophthong distinct from maid
+maid	M FACE_II D	mæɪd		face_split,face_ii	Trudgill 2004, 2021	ME /ai/ diphthong distinct from made
+daze	D FACE_I Z	deːz		face_split,face_i	Trudgill 2004, 2021	ME /aː/ monophthong distinct from days
+days	D FACE_II Z	dæɪz		face_split,face_ii	Trudgill 2004, 2021	ME /ai/ diphthong distinct from daze
+face	F FACE_I S	feːs		face_i	Trudgill 2004, 2021	FACE I monophthong
+gate	G FACE_I T	ɡeːʔ		face_i,t_glottaling	Trudgill 2004, 2021	FACE I + word-final post-vocalic /t/ glottaling
+rain	R FACE_II N	ɹæɪn		face_ii	Trudgill 2004, 2021	FACE II diphthong
+great	G R FACE_I T	ɡɹeːʔ		face_i,etymology_exception,t_glottaling	Trudgill 2004, 2021	ea word in FACE I + coda glottaling
+eight	FACE_II T	æɪʔ		face_ii,etymology_exception,t_glottaling	Trudgill 2004, 2021	eigh word in FACE II + coda glottaling
+moan	M GOAT_I N	mʊun		goat_split,goat_i	Trudgill 1974, 2004, 2021	ME /ɔː/ distinct from mown
+mown	M GOAT_II N	mʌʊn		goat_split,goat_ii	Trudgill 1974, 2004, 2021	ME /ɔu/ distinct from moan
+nose	N GOAT_I Z	nʊuz		goat_split,goat_i	Trudgill 1974, 2004, 2021	ME /ɔː/ distinct from knows
+knows	N GOAT_II Z	nʌʊz		goat_split,goat_ii	Trudgill 1974, 2004, 2021	ME /ɔu/ distinct from nose
+sole	S GOAT_I L	sʊul		goat_split,goat_i,clear_l	Trudgill 2004, 2021	GOAT I with clear /l/
+soul	S GOAT_II L	sʌʊl		goat_split,goat_ii,clear_l	Trudgill 2004, 2021	GOAT II with clear /l/
+doe	D GOAT_I	dʊu		goat_split,goat_i	Trudgill 2004, 2021	GOAT I open syllable
+dough	D GOAT_II	dʌʊ		goat_split,goat_ii	Trudgill 2004, 2021	GOAT II open syllable
+snow	S N GOAT_II	snʌʊ		goat_ii	Trudgill 2004, 2021	GOAT II
+home	H SHORT_U M	hʊm		short_u	Trudgill 2004, 2021	East Anglian Short /ʊ/
+road	R SHORT_U D	ɹʊd		short_u	Trudgill 2004, 2021; SED Vol. 3	East Anglian Short /ʊ/
+boat	B SHORT_U T	bʊʔ		short_u,t_glottaling	Trudgill 2004, 2021; SED Vol. 3	East Anglian Short /ʊ/ + coda /t/ glottaling
+stone	S T SHORT_U N	stʊn		short_u	Trudgill 2004, 2021	East Anglian Short /ʊ/
+coat	K SHORT_U T	kʊʔ		short_u,t_glottaling	Trudgill 2004, 2021; SED Vol. 3	East Anglian Short /ʊ/ + coda /t/ glottaling
+bone	B SHORT_U N	bʊn		short_u	Trudgill 2004, 2021	East Anglian Short /ʊ/
+roof	R SHORT_U F	ɹʊf		short_u	Trudgill 2004, 2021	GOOSE shortening
+room	R SHORT_U M	ɹʊm		short_u	Trudgill 2004, 2021	GOOSE shortening
+spoon	S P SHORT_U N	spʊn		short_u	Trudgill 2004, 2021	GOOSE shortening
+boot	B SHORT_U T	bʊʔ		short_u,t_glottaling	Trudgill 2004, 2021	GOOSE shortening + coda glottaling
+foam	F GOAT_I M	fʊum		short_u_guard,goat_i	Trudgill 2004, 2021	Explicit non-shortening GOAT I
+coal	K GOAT_I L	kʊul		short_u_guard,goat_i,clear_l	Trudgill 2004, 2021	No shortening before /l/
+church	CH NURSE_CHK R_CODA CH	tʃɐtʃ	tʃɜːtʃ	nurse_chk_7th_vowel	Trudgill 1974, 2004, 2021	7th short vowel [ɐ] primary; emerging [ɜː] variant
+first	F NURSE_CHK R_CODA S T	fɐst	fɜːst	nurse_chk_7th_vowel,post_obstruent_t	Trudgill 1974, 2004, 2021	Post-obstruent /t/ stays oral [t]
+bird	B NURSE_CHK R_CODA D	bɐd	bɜːd	nurse_chk_7th_vowel	Trudgill 1974, 2004, 2021	7th short vowel [ɐ] primary; [ɜː] variant
+shirt	SH NURSE_CHK R_CODA T	ʃɐʔ	ʃɜːʔ	nurse_chk_7th_vowel,t_glottaling	Trudgill 1974, 2004, 2021	7th short vowel [ɐ] + coda glottaling
+dirt	D NURSE_CHK R_CODA T	dɐʔ	dɜːʔ	nurse_chk_7th_vowel,t_glottaling	Trudgill 2004, 2021	7th short vowel [ɐ] + coda glottaling
+third	TH NURSE_CHK R_CODA D	θɐd	θɜːd	nurse_chk_7th_vowel,no_th_fronting	Trudgill 2004, 2021	7th short vowel [ɐ] + dental θ
+turkey	STRESS1 T NURSE_CHK R_CODA K HAPPY	ˈtɐˀkə	ˈtɜːˀkə	nurse_chk_7th_vowel,glottal_reinforcement,schwa_happy	Trudgill 1974, 2021	7th short vowel + glottal reinforcement of /k/
+fur	F NURSE_OPEN R_CODA	fɜː		nurse_open	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+fern	F NURSE_OPEN R_CODA N	fɜːn		nurse_open	Trudgill 2004, 2021	ME er stays long [ɜː]
+heard	H NURSE_OPEN R_CODA D	hɜːd		nurse_open,h_retention	Trudgill 2004, 2021	ME ear stays long [ɜː] + /h/-retention
+earth	NURSE_OPEN R_CODA TH	ɜːθ		nurse_open,no_th_fronting	Trudgill 2004, 2021	ME ear stays long [ɜː]
+village	STRESS1 V KIT L WEAK_KIT JH	ˈvɪlədʒ	ˈwɪlədʒ	vw_recessive,schwa_weak_kit	Ellis 1889; Trudgill 2021	Primary [v], recessive conservative [w] variant
+very	STRESS1 V DRESS R HAPPY	ˈvɛɹə	ˈwɛɹə	vw_recessive,schwa_happy	Ellis 1889; Trudgill 2021	Primary [v], recessive conservative [w] variant
+vicar	STRESS1 V KIT K LETTER R_CODA	ˈvɪˀkə	ˈwɪˀkə	vw_recessive,glottal_reinforcement	Ellis 1889; Trudgill 2021	Recessive [w] variant + glottal reinforcement of /k/
+vinegar	STRESS1 V KIT N WEAK_KIT G LETTER R_CODA	ˈvɪnəɡə	ˈwɪnəɡə	vw_recessive,schwa_weak_kit	Ellis 1889; Trudgill 2021	Recessive [w] variant
+view	V Y GOOSE	vʉː	wʉː	vw_recessive,total_yod_drop	Trudgill 2004, 2021	Total yod-drop + recessive [w] variant
+vote	V GOAT_I T	vʊuʔ	wʊuʔ	vw_recessive,counterfeeding_w_loss,t_glottaling	Trudgill 2004, 2021	Recessive [w] must NOT trigger /w/-loss
+vow	V MOUTH	vɛʉ	wɛʉ	vw_recessive,counterfeeding_w_loss,mouth	Trudgill 2004, 2021	Recessive [w] + fronted MOUTH
+woman	STRESS1 W_DROP FOOT M COMMA N	ˈʊmən		w_loss	Trudgill 2004, 2021; SED Vol. 3	Traditional initial /w/-loss before [ʊ]
+wood	W_DROP FOOT D	ʊd		w_loss	Trudgill 2004, 2021; SED Vol. 3	Traditional initial /w/-loss before [ʊ]
+wool	W_DROP FOOT L	ʊl		w_loss,clear_l	Trudgill 2004, 2021; SED Vol. 3	Traditional initial /w/-loss + clear [l]
+always	STRESS1 THOUGHT L W_DROP WEAK_KIT Z	ˈɔːləz		w_loss_unstressed	Trudgill 2004, 2021	Unstressed /w/-loss + vowel reduction
+music	STRESS1 M Y GOOSE Z WEAK_KIT K	ˈmʉːzəˀk		total_yod_drop,schwa_weak_kit,glottal_reinforcement	Trudgill 2004, 2021	Total yod-drop + glottal reinforcement of /k/
+beautiful	STRESS1 B Y GOOSE T WEAK_KIT F COMMA L	ˈbʉːʔəfəl		total_yod_drop,t_glottaling,clear_l	Trudgill 2004, 2021	Total yod-drop + intervocalic /t/ glottaling
+few	F Y GOOSE	fʉː		total_yod_drop	Trudgill 2004, 2021	Total yod-drop after /f/
+pew	P Y GOOSE	pʉː		total_yod_drop	Trudgill 2004, 2021	Total yod-drop after /p/
+cute	K Y GOOSE T	kʉːʔ		total_yod_drop,t_glottaling	Trudgill 2004, 2021	Total yod-drop + coda /t/ glottaling
+huge	H Y GOOSE JH	hʉːdʒ		total_yod_drop,h_retention	Trudgill 2004, 2021	Total yod-drop after /h/
+pure	P Y CURE R_CODA	pɜː		total_yod_drop,cure_nurse,rule_ordering	Trudgill 2004, 2021	Yod-drop feeds CURE->[ɜː]
+cure	K Y CURE R_CODA	kɜː		total_yod_drop,cure_nurse,rule_ordering	Trudgill 2004, 2021	Yod-drop feeds CURE->[ɜː]
+poor	P CURE_THOUGHT R_CODA	pɔː		cure_thought	Trudgill 2004, 2021	CURE_THOUGHT -> [ɔː]
+dew	D Y GOOSE	dʉː		total_yod_drop	Trudgill 2004, 2021	Alveolar yod-drop
+tune	T Y GOOSE N	tʉːn		total_yod_drop	Trudgill 2004, 2021	Alveolar yod-drop
+city	STRESS1 S KIT T HAPPY	ˈsɪʔə		schwa_happy,t_glottaling	Trudgill 2004, 2021	Intervocalic /t/ glottaling + schwa HAPPY
+money	STRESS1 M STRUT N HAPPY	ˈmʌnə		schwa_happy	Trudgill 2004, 2021	Strict schwa-only unstressed HAPPY
+window	STRESS1 W KIT N D COMMA	ˈwɪndə		schwa_unstressed	Trudgill 2004, 2021	Unstressed -ow -> [ə]
+wanted	STRESS1 W LOT N T WEAK_KIT D	ˈwɑntəd		unrounded_lot,schwa_weak_kit,post_nasal_t	Trudgill 2004, 2021	Post-nasal /t/ stays oral before unstressed vowel
+horses	STRESS1 H NORTH R_CODA S WEAK_KIT Z	ˈhɔːsəz		h_retention,schwa_weak_kit	Trudgill 2004, 2021	Unstressed -es -> [ə]
+rabbit	STRESS1 R TRAP B WEAK_KIT T	ˈɹæbəʔ		schwa_weak_kit,t_glottaling	Trudgill 2004, 2021	Unstressed -it -> [ə] + coda glottaling
+water	STRESS1 W THOUGHT T LETTER R_CODA	ˈwɔːʔə		t_glottaling	Trudgill 1974, 2004, 2021	Intervocalic /t/ glottaling
+butter	STRESS1 B STRUT T LETTER R_CODA	ˈbʌʔə		t_glottaling	Trudgill 1974, 2004, 2021	Intervocalic /t/ glottaling
+paper	STRESS1 P FACE_I P LETTER R_CODA	ˈpeːˀpə		face_i,glottal_reinforcement	Trudgill 2004, 2021	FACE I + East Anglian glottal reinforcement of /p/
+happy	STRESS1 H TRAP P HAPPY	ˈhæˀpə		h_retention,schwa_happy,glottal_reinforcement	Trudgill 2004, 2021	Retained /h/ + glottal reinforcement + schwa HAPPY
+little	STRESS1 L KIT T L	ˈlɪʔl̩		clear_l,t_glottaling	Trudgill 2004, 2021	Pre-syllabic-lateral /t/ glottaling + clear [l̩]
+bottle	STRESS1 B LOT T L	ˈbɑʔl̩		unrounded_lot,clear_l,t_glottaling	Trudgill 2004, 2021	Unrounded LOT + glottal /t/ + clear [l̩]
+beer	B NEAR R_CODA	bɪə	bɛː	near_square_emerging_merger	Ellis 1889; Trudgill 2021	Distinct primary; emerging early-20th merged [ɛː] variant
+bear	B SQUARE R_CODA	bɛə	bɛː	near_square_emerging_merger	Ellis 1889; Trudgill 2021	Distinct primary; emerging early-20th merged [ɛː] variant
+here	H NEAR R_CODA	hɪə	hɛː	near_square_emerging_merger,h_retention	Ellis 1889; Trudgill 2021	Distinct primary; emerging [ɛː] variant
+hair	H SQUARE R_CODA	hɛə	hɛː	near_square_emerging_merger,h_retention	Ellis 1889; Trudgill 2021	Distinct primary; emerging [ɛː] variant
+player	STRESS1 P L FACE_II LETTER R_CODA	plæː		smoothing	Trudgill 1974, 2004, 2021	Triphthong smoothing æɪ+ə -> æː
+fire	STRESS1 F PRICE LETTER R_CODA	faː		smoothing	Trudgill 1974, 2004, 2021	Triphthong smoothing ɒɪ+ə -> aː
+tower	STRESS1 T MOUTH LETTER R_CODA	taː		smoothing	Trudgill 1974, 2004, 2021	Triphthong smoothing ɛʉ+ə -> aː
+doing	STRESS1 D GOOSE WEAK_KIT NG_UNSTRESSED	dɜːn		smoothing,alveolar_ing	Trudgill 1974, 2004, 2021	Hiatus -ing smoothing ʉː+ən -> ɜːn
+going	STRESS1 G GOAT_I WEAK_KIT NG_UNSTRESSED	ɡɔːn	ɡɜːn	smoothing,alveolar_ing	Trudgill 1974, 2004, 2021	Going smoothing ɡɔːn | ɡɜːn
+playing	STRESS1 P L FACE_II WEAK_KIT NG_UNSTRESSED	plæːn		smoothing,alveolar_ing	Trudgill 1974, 2004, 2021	Hiatus -ing smoothing æɪ+ən -> æːn
+trying	STRESS1 T R PRICE WEAK_KIT NG_UNSTRESSED	tɹaːn		smoothing,alveolar_ing	Trudgill 1974, 2004, 2021	Hiatus -ing smoothing ɒɪ+ən -> aːn
+knowing	STRESS1 N GOAT_II WEAK_KIT NG_UNSTRESSED	nɜːn		smoothing,alveolar_ing	Trudgill 1974, 2004, 2021	Hiatus -ing smoothing ʌʊ+ən -> ɜːn
+walking	STRESS1 W THOUGHT K WEAK_KIT NG_UNSTRESSED	ˈwɔːˀkən		alveolar_ing,glottal_reinforcement	Trudgill 1974, 2021	Alveolar -ing + glottal reinforcement of /k/
+sing	S KIT NG	sɪŋ		velar_ng_stressed	Trudgill 2021	Stressed lexical /ŋ/ stays velar
+hill	H KIT L	hɪl		h_retention,clear_l	Trudgill 1999, 2021	Retained /h/ + clear /l/
+house	H MOUTH S	hɛʉs		h_retention,mouth	Trudgill 2004, 2021	Retained /h/ + fronted MOUTH
+bell	B DRESS L	bɛl		clear_l	Trudgill 2004, 2021	Clear /l/ in coda
+think	TH KIT NG K	θɪŋk		no_th_fronting,post_nasal_k	Trudgill 2021	Retained dental θ, post-nasal /k/ stays oral
+old	GOAT_II L_OLD D	ʌʊd		l_loss_old	Trudgill 2004, 2021; SED Vol. 3	Historical /l/-loss before /d/
+cold	K GOAT_II L_OLD D	kʌʊd		l_loss_old	Trudgill 2004, 2021; SED Vol. 3	Historical /l/-loss before /d/
+told	T GOAT_II L_OLD D	tʌʊd		l_loss_old	Trudgill 2004, 2021; SED Vol. 3	Historical /l/-loss before /d/
+car	K START R_CODA	kaː		front_start_bath,non_rhotic	Trudgill 2004, 2021	Very front open [aː], non-rhotic
+bath	B BATH TH	baːθ		front_start_bath,no_th_fronting	Trudgill 2004, 2021	Front [aː] + dental θ
+lot	L LOT T	lɑʔ		unrounded_lot,t_glottaling	Trudgill 2004, 2021	Unrounded LOT + coda glottaling
+dog	D CLOTH G	dɔːɡ		long_cloth	Trudgill 2004, 2021	Traditional long CLOTH [ɔː]
+off	CLOTH F	ɔːf		long_cloth	Trudgill 2004, 2021	Traditional long CLOTH [ɔː]
+line	L PRICE N	lɒɪn		price_choice_distinct	Trudgill 2004, 2021	Backed PRICE [ɒɪ] distinct from loin
+loin	L CHOICE N	lɔɪn		price_choice_distinct	Trudgill 2004, 2021	CHOICE [ɔɪ] distinct from line
+fleece	F L FLEECE S	flɪis		upgliding_fleece	Trudgill 2004, 2021	Upgliding FLEECE [ɪi]
+get	G DRESS_RAISED T	ɡɪʔ		dress_raised,t_glottaling	Trudgill 2004, 2021	DRESS raising + coda glottaling
+yet	Y DRESS_RAISED T	jɪʔ		dress_raised,t_glottaling	Trudgill 2004, 2021	DRESS raising + coda glottaling
+catch	K TRAP_RAISED CH	kɛtʃ		trap_raised	Trudgill 2004, 2021	Traditional TRAP raising
+have	H TRAP_RAISED V	hɛv		trap_raised,coda_v_retained	Trudgill 2004, 2021	Coda /v/ retained
+sermon	STRESS1 S NURSE_OPEN R_CODA M COMMA N	ˈsɜːmən	ˈsɜːmənt	forby_paragoge_archaic,nurse_open	Forby 1830; Trudgill 2021	Archaic paragoge alternate
+gown	G MOUTH N	ɡɛʉn	ɡɛʉnd	forby_paragoge_archaic,mouth	Forby 1830; Trudgill 2021	Archaic paragoge alternate
+scholar	STRESS1 S K LOT L LETTER R_CODA	ˈskɑlə	ˈskɑləd	forby_paragoge_archaic,unrounded_lot	Forby 1830; Trudgill 2021	Archaic paragoge alternate

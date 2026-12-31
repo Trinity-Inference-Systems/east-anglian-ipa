@@ -1,0 +1,86 @@
+word	target_set	citation	notes
+church	NURSE_CHK	Trudgill 1974, 2004, 2021; Forby 1830	Canonical 7th checked short vowel [ɐ] (ME ur)
+first	NURSE_CHK	Trudgill 1974, 2004, 2021; Forby 1830	Canonical 7th checked short vowel [ɐ] (ME ir)
+bird	NURSE_CHK	Trudgill 1974, 2004, 2021; Forby 1830	Canonical 7th checked short vowel [ɐ] (ME ir)
+shirt	NURSE_CHK	Trudgill 1974, 2004, 2021; Forby 1830	Closed-syllable ME ir -> [ɐ]
+dirt	NURSE_CHK	Trudgill 2004, 2021; Forby 1830	Closed-syllable ME ir -> [ɐ]
+third	NURSE_CHK	Trudgill 2004, 2021; Forby 1830	Closed-syllable ME ir -> [ɐ]
+turkey	NURSE_CHK	Trudgill 1974, 2021	Closed-syllable ME ur -> [ɐ]
+turn	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ]
+burn	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ]
+burnt	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ] (incl. sunburnt)
+hurt	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ]
+nurse	NURSE_CHK	Trudgill 1974, 2021	Closed-syllable ME ur -> [ɐ]
+purse	NURSE_CHK	Trudgill 2004, 2021	Closed-syllable ME ur -> [ɐ]
+curse	NURSE_CHK	Trudgill 2004, 2021	Closed-syllable ME ur -> [ɐ]
+burst	NURSE_CHK	Trudgill 2004, 2021; Forby 1830	Closed-syllable ME ur -> [ɐ]
+curd	NURSE_CHK	Forby 1830; Trudgill 2021	Explicitly cited by Forby 1830 -> [ɐ]
+word	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+work	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+world	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+worm	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+worse	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+worst	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+worth	NURSE_CHK	Trudgill 2004, 2021; SED Vol. 3	Closed-syllable ME or after /w/ -> [ɐ]
+girl	NURSE_CHK	Trudgill 2004, 2021	Closed-syllable ME ir -> [ɐ]
+skirt	NURSE_CHK	Trudgill 2021	Closed-syllable ME ir -> [ɐ]
+birch	NURSE_CHK	Trudgill 2021; SED Vol. 3	Closed-syllable ME ir -> [ɐ]
+birth	NURSE_CHK	Trudgill 2021	Closed-syllable ME ir -> [ɐ]
+thirst	NURSE_CHK	Trudgill 2021; Forby 1830	Closed-syllable ME ir -> [ɐ]
+whirl	NURSE_CHK	Trudgill 2021	Closed-syllable ME ir -> [ɐ]
+chirp	NURSE_CHK	Trudgill 2021	Closed-syllable ME ir -> [ɐ]
+turf	NURSE_CHK	Trudgill 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ]
+curl	NURSE_CHK	Trudgill 2021	Closed-syllable ME ur -> [ɐ]
+murder	NURSE_CHK	Trudgill 2021	Closed-syllable ME ur -> [ɐ]
+further	NURSE_CHK	Trudgill 2021	Closed-syllable ME ur -> [ɐ]
+furthest	NURSE_CHK	Trudgill 2021	Superlative of further -> [ɐ]
+thursday	NURSE_CHK	Trudgill 2021; SED Vol. 3	Closed-syllable ME ur -> [ɐ]
+purple	NURSE_CHK	Trudgill 2021	Closed-syllable ME ur -> [ɐ]
+curtain	NURSE_CHK	Trudgill 2021	Closed-syllable ME ur -> [ɐ]
+fur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+her	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+sir	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+stir	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+blur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+purr	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+cur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+fir	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+slur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+spur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+whir	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+whirr	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+bur	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+burr	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+fern	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+earth	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+heard	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+learn	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+earn	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+herb	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+serve	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+nerve	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+term	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+germ	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+pearl	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+earl	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+yearn	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+stern	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+verse	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+search	NURSE_OPEN	Trudgill 2004, 2021	ME er/ear stays long [ɜː]
+perch	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+herd	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+verb	NURSE_OPEN	Trudgill 2004, 2021	ME er stays long [ɜː]
+were	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː]
+occur	NURSE_OPEN	Trudgill 2004, 2021	Open final -ur stays long [ɜː] across inflections
+recur	NURSE_OPEN	Trudgill 2004, 2021	Open final -ur stays long [ɜː] across inflections
+concur	NURSE_OPEN	Trudgill 2004, 2021	Open final -ur stays long [ɜː] across inflections
+incur	NURSE_OPEN	Trudgill 2004, 2021	Open final -ur stays long [ɜː] across inflections
+demur	NURSE_OPEN	Trudgill 2004, 2021	Open final -ur stays long [ɜː] across inflections
+defer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+infer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+prefer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+refer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+transfer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+confer	NURSE_OPEN	Trudgill 2004, 2021	ME er / open -er stays long [ɜː] across inflections
+lour	NURSE_OPEN	Trudgill 2004, 2021	Open syllable stays long [ɜː] across inflections
+burly	NURSE_CHK	Trudgill 2021	Closed ME ur before /l/ (not bur + -ly) -> [ɐ]

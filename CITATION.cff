@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this software or the Traditional East Anglian IPA lexicons in research or speech synthesis work, please cite it as below."
+title: "east-anglian-ipa: Rule-Based IPA Lexicons for Traditional East Anglian"
+type: software
+version: 0.1.0
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/Trinity-Inference-Systems/east-anglian-ipa"
+url: "https://gitlab.com/Integral_Cody/east-anglian-ipa"
+abstract: >-
+  Deterministic, rule-based Python toolchain and compiled IPA pronunciation
+  lexicons preserving Traditional East Anglian across two separate historical
+  periods (early 19th-century Forby and late 19th / early 20th-century
+  Trudgill / Ellis / SED) for neural text-to-speech engines and forced
+  alignment. Built on published dialectology by Peter Trudgill, Robert Forby,
+  A. J. Ellis, and the Survey of English Dialects (Vol. 3), and open reference
+  lexicons (Britfone, ipa-dict, CMUdict).
+keywords:
+  - East Anglian English
+  - Traditional East Anglian
+  - IPA pronunciation dictionary
+  - dialect preservation
+  - neural TTS
+  - forced alignment
+  - historical phonology
+authors:
+  - name: "Trinity Inference Systems"
+  - name: "east-anglian-ipa contributors"
+references:
+  - type: book
+    authors:
+      - family-names: Forby
+        given-names: Robert
+    title: "The Vocabulary of East Anglia"
+    year: 1830
+    publisher:
+      name: "J. B. Nichols and Son"
+  - type: book
+    authors:
+      - family-names: Ellis
+        given-names: Alexander John
+    title: "On Early English Pronunciation, Part V: The Existing Phonology of English Dialects"
+    year: 1889
+    publisher:
+      name: "Trübner & Co."
+  - type: book
+    authors:
+      - family-names: Trudgill
+        given-names: Peter
+    title: "The Social Differentiation of English in Norwich"
+    year: 1974
+    publisher:
+      name: "Cambridge University Press"
+  - type: book
+    authors:
+      - family-names: Trudgill
+        given-names: Peter
+    title: "The Norfolk Dialect"
+    year: 2004
+    publisher:
+      name: "Breedon Books"
+  - type: book
+    authors:
+      - family-names: Trudgill
+        given-names: Peter
+    title: "East Anglian English"
+    year: 2021
+    publisher:
+      name: "De Gruyter Mouton"

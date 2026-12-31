@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ea-ipa"
+version = "0.1.0"
+description = "Deterministic rule-based Traditional East Anglian IPA lexicon compiler and TTS export adapters"
+readme = "README.md"
+license = { text = "MIT (code) and CC-BY-4.0 (curated linguistic data)" }
+requires-python = ">=3.12"
+authors = [{ name = "Trinity Inference Systems" }]
+keywords = ["east-anglian", "ipa", "phonology", "dialect", "tts", "mfa", "linguistics"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "hypothesis>=6.112.0",
+    "ruff>=0.7.0",
+    "mypy>=1.12.0",
+]
+
+[project.scripts]
+ea-ipa = "ea_ipa.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ea_ipa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "W", "N"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+packages = ["ea_ipa"]
